@@ -228,7 +228,6 @@ export function AlpineRouteMap() {
         <b>N</b><span>✦</span>
       </div>
       <div className="alpine-waypoint-scale">ALPINE ROUTE · 12 DAYS · 13 STOPS</div>
-      <div className="alpine-waypoint-privacy">城市級規劃路線 · 非即時定位</div>
     </section>
   );
 }

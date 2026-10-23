@@ -242,9 +242,6 @@ export function AlpineRouteMotion() {
         ))}
       </div>
 
-      <div className="alpine-motion-caption">
-        城市級行程規劃 · 非即時定位
-      </div>
     </AbsoluteFill>
   );
 }

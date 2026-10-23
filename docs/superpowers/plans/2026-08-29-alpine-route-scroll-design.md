@@ -40,7 +40,7 @@
 
 - 路線區提供繁中 `aria-label`，目前站點資訊使用 `aria-live="polite"`。
 - 控制使用原生 `<button>`，第一站的上一站按鈕為 disabled。
-- 不公開住宿或即時定位；畫面標示「城市級行程規劃」。
+- 不公開住宿或即時定位；畫面不額外顯示定位免責文字。
 - 不使用 D3 transition、CSS keyframes、計時器或 GSAP 自動播放來驅動 composition。
 
 ## 驗收

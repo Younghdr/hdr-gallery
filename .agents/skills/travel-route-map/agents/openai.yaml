@@ -1,0 +1,5 @@
+interface:
+  display_name: "旅程路線地圖"
+  short_description: "建立具真實底圖、中文標示與清楚國界的互動旅程路線圖"
+  brand_color: "#E86736"
+  default_prompt: "使用 $travel-route-map 將這趟行程製作成納米比亞風格的真實互動路線地圖。"
