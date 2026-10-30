@@ -31,3 +31,64 @@
   .route-intro>p{max-width:900px;font-size:22px}
   .route-intro .section-label{font-size:16px}
 }
+
+/* The facts must fit their actual column, including unfolded portrait views.
+   Let the inner rows reflow independently of the outer page breakpoint. */
+.travel-page .portrait-list {
+  container-name: namibia-portrait-notes;
+  container-type: inline-size;
+  min-width: 0;
+}
+.travel-page .portrait-list article>* {
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 1600px) {
+  .travel-page .country-portrait {
+    grid-template-columns: minmax(0, 1fr);
+    gap: clamp(32px, 5vw, 64px);
+    padding-inline: clamp(20px, 5vw, 80px);
+  }
+  .travel-page .portrait-heading h2 {
+    max-width: 100%;
+    font-size: clamp(1.85rem, 4.6vw, 3.3rem);
+    line-height: 1.3;
+    letter-spacing: -.035em;
+  }
+  .travel-page .portrait-heading>p:not(.section-label) {
+    max-width: 42em;
+    font-size: 16px;
+    line-height: 1.95;
+  }
+  .travel-page .portrait-list article {
+    grid-template-columns: minmax(0, 84px) minmax(0, 1fr);
+    gap: 16px 24px;
+  }
+  .travel-page .portrait-list article>p { grid-column: 2; font-size: 16px; }
+  .travel-page .portrait-list h3 { font-size: clamp(1.25rem, 2.3vw, 1.75rem); line-height: 1.5; }
+  .travel-page .portrait-link { grid-template-columns: minmax(0, 1fr); }
+  .travel-page .portrait-link a { min-width: 0; max-width: 100%; }
+}
+
+@container namibia-portrait-notes (max-width: 720px) {
+  .travel-page .portrait-list article {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+    padding-block: 28px;
+  }
+  .travel-page .portrait-list article>* { grid-column: 1; }
+  .travel-page .portrait-list article>p { grid-column: 1; }
+}
+
+/* Same document-flow fallback for browsers without container queries. */
+@media (max-width: 800px) {
+  .travel-page .portrait-list article {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+    padding-block: 28px;
+  }
+  .travel-page .portrait-list article>* { grid-column: 1; }
+  .travel-page .portrait-list article>p { grid-column: 1; }
+}
