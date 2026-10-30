@@ -69,7 +69,7 @@ export function Reveal({ children, className }: MotionProps) {
 
 export function SiteFrame({ children, music }: { children: React.ReactNode; music?: MusicItem[] }) {
   return (
-    <div className="min-h-screen overflow-hidden">
+    <div className="site-frame min-h-screen overflow-hidden">
       <ImageProtection />
       <Header />
       {children}
@@ -92,13 +92,13 @@ function Header() {
     }`;
 
   return (
-    <header className="fixed left-0 right-0 top-0 z-50 border-b border-white/10 bg-ink/70 backdrop-blur-2xl">
+    <header className="site-header fixed left-0 right-0 top-0 z-50 border-b border-white/10 bg-ink/70 backdrop-blur-2xl">
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-6 px-5 py-4 lg:px-8">
         <Link href="/" className="min-w-0">
           <span className="block text-sm font-semibold tracking-[0.18em] text-pearl">{brand.name}</span>
           <span className="block text-xs text-mist">{brand.taglineEn}</span>
         </Link>
-        <nav className="hidden items-center gap-1 md:flex">
+        <nav className="hidden items-center gap-1 lg:flex">
           {navItems.map((item) => {
             const active = item.href === "/" ? normalizedPathname === "/" : normalizedPathname.startsWith(item.href);
             if (item.href === "/travel") {
@@ -133,9 +133,9 @@ function Header() {
         </nav>
         <button
           type="button"
-          aria-label={menuOpen ? "Close menu" : "Open menu"}
+          aria-label={menuOpen ? "關閉選單" : "開啟選單"}
           aria-expanded={menuOpen}
-          className="inline-flex h-10 w-10 items-center justify-center rounded-full text-pearl transition hover:bg-white/10 md:hidden"
+          className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full text-pearl transition hover:bg-white/10 lg:hidden"
           onClick={() => setMenuOpen((open) => !open)}
         >
           {menuOpen ? (
@@ -158,7 +158,7 @@ function Header() {
           animate={{ opacity: 1, y: 0 }}
           exit={{ opacity: 0, y: -12 }}
           transition={{ duration: 0.2 }}
-          className="absolute left-0 right-0 top-full border-b border-white/10 bg-ink/95 px-5 py-4 backdrop-blur-2xl md:hidden"
+          className="site-mobile-menu absolute left-0 right-0 top-full border-b border-white/10 bg-ink/95 px-5 py-4 backdrop-blur-2xl lg:hidden"
         >
           <div className="flex flex-col gap-1">
             {navItems.map((item) => {
@@ -220,7 +220,7 @@ function Footer() {
 export function Hero({ image, alt }: { image: string; alt?: string }) {
   const imageAlt = alt || copy.hero.zh;
   return (
-    <section className="relative flex min-h-[92vh] flex-col items-center justify-end px-5 pb-20 pt-32 text-center lg:px-8">
+    <section className="site-hero relative flex min-h-[92vh] flex-col items-center justify-end px-5 pb-20 pt-32 text-center lg:px-8">
       <div className="absolute inset-0 -z-10">
         <img src={image} alt={imageAlt} className="hero-image h-full w-full object-cover object-[center_42%] md:object-center" />
         <div className="absolute inset-0 bg-gradient-to-b from-ink/70 via-ink/55 to-ink" />

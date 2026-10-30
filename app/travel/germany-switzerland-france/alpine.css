@@ -289,6 +289,128 @@
 .alpine-day-film-pending>div p { margin: 12px 0 0; font: 500 clamp(1.7rem, 3vw, 3rem)/1.4 "Noto Serif TC", Georgia, serif; }
 .alpine-day-film-pending>div small { color: #85938c; font-size: 11px; }
 
+.alpine-day-route-feature {
+  padding: clamp(86px, 8vw, 150px) clamp(24px, 6vw, 120px);
+  border-top: 1px solid #314039;
+  background: #0c1512;
+}
+.alpine-day-route-feature>header {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(300px, .85fr);
+  gap: clamp(38px, 7vw, 130px);
+  align-items: end;
+  width: min(100%, 1480px);
+  margin: 0 auto 42px;
+}
+.alpine-day-route-feature>header p {
+  margin: 0 0 15px;
+  color: #ff7447;
+  font: 700 9px/1.4 monospace;
+  letter-spacing: .18em;
+}
+.alpine-day-route-feature>header h2 {
+  margin: 0;
+  color: #f2eee4;
+  font: 500 clamp(2rem, 3.3vw, 3.8rem)/1.15 "Noto Serif TC", Georgia, serif;
+  letter-spacing: -.035em;
+}
+.alpine-day-route-feature>header>span {
+  max-width: 620px;
+  color: #a9b5af;
+  font: 15px/1.9 "Noto Serif TC", Georgia, serif;
+}
+.alpine-day-route-feature figure {
+  width: min(100%, 1480px);
+  margin: 0 auto;
+  border: 1px solid #3b4b44;
+  background: #111a17;
+  box-shadow: 0 28px 80px rgba(0, 0, 0, .28);
+}
+.alpine-day-route-feature img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+}
+.alpine-day-route-feature figcaption {
+  display: flex;
+  justify-content: space-between;
+  gap: 28px;
+  padding: 18px 22px;
+  border-top: 1px solid #3b4b44;
+  color: #7f8f87;
+  font: 8px/1.4 monospace;
+  letter-spacing: .15em;
+}
+.alpine-day-route-feature figcaption b { color: #cfd8d3; font-weight: 500; }
+
+.alpine-day-journal {
+  padding: clamp(100px, 9vw, 170px) clamp(24px, 7vw, 140px);
+  background: #f1eee6;
+  color: #111713;
+}
+.alpine-day-journal-head {
+  display: grid;
+  grid-template-columns: minmax(180px, .55fr) minmax(520px, 1.45fr);
+  gap: 28px clamp(44px, 7vw, 130px);
+  width: min(100%, 1380px);
+  margin: 0 auto clamp(82px, 8vw, 145px);
+  padding-bottom: 38px;
+  border-bottom: 1px solid #aeb5af;
+}
+.alpine-day-journal-head p {
+  margin: 8px 0 0;
+  color: #3f6c59;
+  font: 700 9px/1.4 monospace;
+  letter-spacing: .18em;
+}
+.alpine-day-journal-head h2 {
+  margin: 0;
+  font: 500 clamp(2.25rem, 3.7vw, 4.4rem)/1.22 "Noto Serif TC", Georgia, serif;
+  letter-spacing: -.04em;
+}
+.alpine-day-journal-head>span {
+  grid-column: 2;
+  color: #6b746f;
+  font: 9px/1.5 monospace;
+  letter-spacing: .14em;
+}
+.alpine-day-journal-body {
+  width: min(100%, 1380px);
+  margin: 0 auto;
+}
+.alpine-journal-chapter {
+  display: grid;
+  grid-template-columns: minmax(260px, .7fr) minmax(0, 1.3fr);
+  gap: clamp(44px, 7vw, 130px);
+  padding: clamp(58px, 6vw, 100px) 0;
+  border-top: 1px solid #bcc1bc;
+}
+.alpine-journal-chapter:first-child { border-top: 0; padding-top: 0; }
+.alpine-journal-chapter>header { align-self: start; }
+.alpine-journal-chapter>header span {
+  display: block;
+  margin-bottom: 22px;
+  color: #728078;
+  font: 8px/1.4 monospace;
+  letter-spacing: .16em;
+}
+.alpine-journal-chapter h3 {
+  max-width: 460px;
+  margin: 0;
+  color: #17382d;
+  font: 500 clamp(1.75rem, 2.5vw, 3rem)/1.3 "Noto Serif TC", Georgia, serif;
+  letter-spacing: -.03em;
+}
+.alpine-journal-chapter>div { max-width: 760px; }
+.alpine-journal-chapter p {
+  margin: 0 0 1.45em;
+  color: #424b46;
+  font: 17px/2 "Noto Serif TC", Georgia, serif;
+}
+.alpine-journal-chapter p:last-child { margin-bottom: 0; }
+
 .alpine-day-photos { padding: clamp(95px, 8vw, 155px) clamp(24px, 6vw, 120px); background: var(--alpine-paper); color: var(--alpine-ink); }
 .alpine-day-photos>header { border-color: #afb6b0; color: #6f7873; }
 .alpine-day-photos>header p { color: var(--alpine-ink); }
@@ -398,8 +520,18 @@
   .alpine-day-intro aside small { grid-column: 1 / -1; }
   .alpine-day-route-strip { padding-inline: 20px; }
   .alpine-day-route-strip ol { width: calc(100vw - 40px); }
-  .alpine-day-film, .alpine-day-photos, .alpine-day-metadata { padding-left: 20px; padding-right: 20px; }
+  .alpine-day-film, .alpine-day-photos, .alpine-day-metadata, .alpine-day-route-feature { padding-left: 20px; padding-right: 20px; }
   .alpine-day-film-pending>div { min-height: 310px; padding: 30px; }
+  .alpine-day-route-feature>header { grid-template-columns: 1fr; gap: 22px; margin-bottom: 28px; }
+  .alpine-day-route-feature>header>span { font-size: 13px; }
+  .alpine-day-route-feature figcaption { padding: 14px 15px; }
+  .alpine-day-journal { padding: 86px 20px; }
+  .alpine-day-journal-head { grid-template-columns: 1fr; margin-bottom: 56px; }
+  .alpine-day-journal-head h2 { font-size: clamp(2rem, 9vw, 3.25rem); }
+  .alpine-day-journal-head>span { grid-column: auto; }
+  .alpine-journal-chapter { grid-template-columns: 1fr; gap: 30px; padding: 62px 0; }
+  .alpine-journal-chapter h3 { max-width: none; }
+  .alpine-journal-chapter p { font-size: 16px; line-height: 1.95; }
   .alpine-photo-grid { grid-template-columns: 1fr; }
   .alpine-photo-grid figure, .alpine-photo-grid figure:nth-child(5n + 1), .alpine-photo-grid figure.orientation-portrait, .alpine-photo-grid figure.orientation-square { grid-column: 1; }
   .alpine-photo-pending { padding: 85px 20px; }
@@ -417,7 +549,7 @@
   .alpine-hero-copy { width: min(1500px, 72vw); }
   .alpine-hero-copy h1 { max-width: 1380px; font-size: 8.3rem; }
   .alpine-hero-copy h2 { max-width: 1100px; font-size: 4rem; }
-  .alpine-opening-copy>p, .alpine-section-head>span, .alpine-day-intro p { font-size: 19px; }
+  .alpine-opening-copy>p, .alpine-section-head>span, .alpine-day-intro p, .alpine-journal-chapter p { font-size: 19px; }
   .alpine-route-map { min-height: 0; }
   .alpine-section-head h2 { font-size: 5.5rem; }
   .alpine-day-title h1 { max-width: 1500px; font-size: 7rem; }

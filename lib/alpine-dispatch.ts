@@ -19,6 +19,20 @@ export type TripGear = {
   shotAt: string;
 };
 
+export type TripRouteFeature = {
+  image: string;
+  alt: string;
+  eyebrow: string;
+  title: string;
+  caption: string;
+};
+
+export type TripStorySection = {
+  eyebrow: string;
+  title: string;
+  paragraphs: string[];
+};
+
 export type TripDay = {
   day: string;
   date: string;
@@ -33,6 +47,8 @@ export type TripDay = {
   note: string;
   hero: string;
   videoUrl: string;
+  routeFeature?: TripRouteFeature;
+  storySections?: TripStorySection[];
   photos: TripPhoto[];
   gear: TripGear;
   publishedAt: string;
@@ -92,7 +108,7 @@ export function youtubeEmbedUrl(url: string): string {
 export function dayStatusLabel(status: TripStatus): string {
   if (status === "published") return "已發佈";
   if (status === "editing") return "影像整理中";
-  return "行程預告";
+  return "尚待整理";
 }
 
 export const alpineRouteStops = [

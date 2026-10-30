@@ -60,7 +60,7 @@ export function Lightbox({
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
           transition={{ duration: 0.2 }}
-          className="fixed inset-0 z-50 flex items-center justify-center bg-ink/95 backdrop-blur-sm"
+          className="photo-lightbox fixed inset-0 z-50 flex items-center justify-center bg-ink/95 backdrop-blur-sm"
           onClick={onClose}
         >
           <button
@@ -103,7 +103,7 @@ export function Lightbox({
             animate={{ opacity: 1, scale: 1 }}
             exit={{ opacity: 0, scale: 0.96 }}
             transition={{ duration: 0.25 }}
-            className="max-h-[92vh] max-w-[96vw]"
+            className="photo-lightbox-content max-h-[92vh] max-w-[96vw]"
             onClick={(e) => e.stopPropagation()}
           >
             {current.sdrSrc ? (

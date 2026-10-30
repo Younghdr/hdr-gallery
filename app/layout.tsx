@@ -1,11 +1,18 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Analytics } from "@/components/analytics";
 import "leaflet/dist/leaflet.css";
 import "./globals.css";
+import "./responsive.css";
 
 const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH || "";
 const SITE_ORIGIN = "https://younghdr.github.io";
 const OG_IMAGE = `${BASE_PATH}/opengraph-image`;
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  viewportFit: "cover",
+};
 
 export const metadata: Metadata = {
   metadataBase: new URL(`${SITE_ORIGIN}${BASE_PATH}/`),
@@ -79,7 +86,7 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="zh-Hant">
-      <body>
+      <body className="adaptive-site">
         {children}
         <Analytics />
       </body>

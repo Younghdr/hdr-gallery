@@ -51,7 +51,7 @@ export default function AlpineDispatchPage() {
           <a href="#field-notes">FORMAT</a>
         </nav>
         <a className="alpine-nav-status" href="#latest">
-          <i /> PRE-DEPARTURE
+          <i /> JOURNAL IN PROGRESS
         </a>
       </header>
 
@@ -115,10 +115,10 @@ export default function AlpineDispatchPage() {
           </a>
         ) : (
           <div className="alpine-latest-empty">
-            <div><span className="live-pulse" /><b>行前規劃中</b></div>
-            <h2>旅程尚未出發，十二日路線已經成形。</h2>
+            <div><span className="live-pulse" /><b>旅程整理中</b></div>
+            <h2>十二日旅程已經結束，影像誌正逐日完成。</h2>
             <aside className="alpine-plan-copy">
-              <p>目前先公開德國、法國、瑞士的城市與鐵道路線。實際日期確認後再補上每日日期；抵達歐洲後，才開始發佈照片、SDE 影片與現場筆記。</p>
+              <p>先以城市路線與現場筆記整理旅程骨架，再逐日補上照片、影片與完整圖說。</p>
               <ul>
                 <li><span>ROUTE</span><b>12 DAYS · READY</b></li>
                 <li><span>DATE</span><b>SEP–OCT 2026</b></li>
@@ -133,7 +133,7 @@ export default function AlpineDispatchPage() {
         <header className="alpine-section-head alpine-section-head-light">
           <p>03 / 12-DAY LOG</p>
           <h2>每天一頁，<br />沿著鐵道繼續往前。</h2>
-          <span>內容尚未抵達時保留完整行程骨架；當天完成的影像會直接取代預告狀態。</span>
+          <span>十二天的行程骨架已經就位；完成的文字、照片與影片會逐日加入。</span>
         </header>
         <ol className="alpine-day-grid">
           {alpineDispatch.days.map((day) => (
@@ -159,7 +159,7 @@ export default function AlpineDispatchPage() {
         {publishedDays.length ? (
           <div>{publishedDays.map((day) => <a key={day.day} href={`${TRIP_PATH}/day/${day.day}/`}>DAY {day.day} · {day.title}<span>↗</span></a>)}</div>
         ) : (
-          <p className="alpine-published-empty">旅程尚未出發。完成的每日影像誌會依發佈時間收錄在這裡。</p>
+          <p className="alpine-published-empty">旅程影像正在整理。完成的每日影像誌會依發佈時間收錄在這裡。</p>
         )}
       </section>
 

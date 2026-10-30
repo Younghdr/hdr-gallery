@@ -8,6 +8,7 @@ import {
   shouldCaptureRouteInput,
 } from "../lib/alpine-route-navigation.ts";
 import {roundProjectedPoint} from "../lib/alpine-route-geometry.ts";
+import {tripAssetUrl} from "../lib/trip-assets.ts";
 
 test("releases upward scrolling at the first stop", () => {
   assert.equal(getRouteWheelAction(-80, 0, 12, false), "release");
@@ -60,4 +61,15 @@ test("keeps route input captured until the active transition finishes", () => {
   assert.equal(shouldCaptureRouteInput(1, 12, true, true), true);
   assert.equal(shouldCaptureRouteInput(-1, 0, false, false), false);
   assert.equal(shouldCaptureRouteInput(1, 12, true, false), false);
+});
+
+test("prefixes local editorial assets for GitHub Pages without changing remote URLs", () => {
+  assert.equal(
+    tripAssetUrl("/travel/germany-switzerland-france/rhine-map.png", "/hdr-gallery"),
+    "/hdr-gallery/travel/germany-switzerland-france/rhine-map.png",
+  );
+  assert.equal(
+    tripAssetUrl("https://images.example.com/rhine-map.png", "/hdr-gallery"),
+    "https://images.example.com/rhine-map.png",
+  );
 });

@@ -112,7 +112,7 @@ export function MusicPlayer({ playlist = [] }: { playlist?: MusicItem[] }) {
   if (!tracks.length) return null;
 
   return (
-    <div className="fixed bottom-5 right-5 z-50 flex items-center gap-2">
+    <div className="site-music-player fixed bottom-5 right-5 z-50 flex items-center gap-2">
       <div className="glass rounded-full px-4 py-2 text-xs text-mist hidden sm:block">
         {trackTitle(currentTrack)}
       </div>

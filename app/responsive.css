@@ -1,0 +1,354 @@
+/* Shared viewport rules. Layout follows available CSS pixels, including a
+   foldable's outer/inner display and split view, without model detection. */
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+.adaptive-site {
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+  padding-inline: var(--safe-left) var(--safe-right);
+}
+
+.adaptive-site main :where(section, article, header, nav, aside, div, figure) {
+  min-width: 0;
+}
+
+.adaptive-site main[class] {
+  min-width: 0;
+  max-width: 100%;
+  overflow-x: clip;
+  overflow-y: visible;
+}
+
+.adaptive-site .site-frame {
+  overflow-x: clip;
+  overflow-y: visible;
+}
+
+.adaptive-site main :where(h1, h2, h3, p, figcaption) {
+  max-inline-size: 100%;
+  overflow-wrap: break-word;
+  line-break: strict;
+}
+
+.adaptive-site main :where(h1, h2, h3) { text-wrap: balance; }
+.adaptive-site main :where(img, video, iframe) { max-width: 100%; }
+.adaptive-site main :where(table) { max-width: 100%; }
+
+.adaptive-site .site-header { padding-top: var(--safe-top); }
+.adaptive-site .site-header>div { padding-inline: max(20px, var(--safe-left)) max(20px, var(--safe-right)); }
+.adaptive-site .site-mobile-menu {
+  max-height: calc(100dvh - 84px - var(--safe-top));
+  overflow-y: auto;
+  overscroll-behavior-y: contain;
+  padding-bottom: max(16px, var(--safe-bottom));
+}
+.adaptive-site .site-music-player {
+  right: max(20px, var(--safe-right));
+  bottom: max(20px, var(--safe-bottom));
+  max-width: calc(100% - 40px - var(--safe-left) - var(--safe-right));
+}
+.adaptive-site .site-music-player>div:first-child {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.adaptive-site .photo-lightbox {
+  padding: calc(52px + var(--safe-top)) max(16px, var(--safe-right)) calc(42px + var(--safe-bottom)) max(16px, var(--safe-left));
+}
+.adaptive-site .photo-lightbox>button {
+  right: max(20px, var(--safe-right));
+  top: calc(12px + var(--safe-top));
+  min-width: 44px;
+  min-height: 44px;
+}
+.adaptive-site .photo-lightbox-content {
+  max-width: 100%;
+  max-height: 100%;
+  overflow-y: auto;
+}
+.adaptive-site .photo-lightbox-content img {
+  max-height: calc(100dvh - 180px - var(--safe-top) - var(--safe-bottom));
+  max-width: 100%;
+  margin-inline: auto;
+}
+
+/* Wide editorial headers need more room than the original phone breakpoints. */
+@media (max-width: 1350px) {
+  .adaptive-site main :is(
+    .au-southern-notes>header, .au-aquarium>header, .au-wildlife>header,
+    .au-attractions>header, .au-sydney-essay>header, .hr-watermill header,
+    .fi-faith>header, .fi-market>header, .fi-sound>header,
+    .ks-opening, .ks-route, .ks-comparison header, .ks-pier-notes header,
+    .overview-opening, .route-intro, .country-portrait, .alpine-section-head
+  ) {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+  .adaptive-site main :is(
+    .au-southern-notes>header, .au-aquarium>header, .au-wildlife>header,
+    .au-attractions>header, .au-sydney-essay>header, .hr-watermill header,
+    .fi-faith>header, .fi-market>header, .fi-sound>header, .ks-opening,
+    .ks-route, .ks-comparison header, .ks-pier-notes header, .overview-opening,
+    .route-intro, .country-portrait, .alpine-section-head
+  )>* {
+    grid-column: auto;
+    grid-row: auto;
+    min-width: 0;
+    max-width: 100%;
+  }
+  .adaptive-site main :is(.fi-faith header h2, .fi-market header h2, .fi-sound h2) {
+    white-space: normal;
+  }
+  .adaptive-site main .destinations-nav { grid-template-columns: minmax(0, 1fr) auto; }
+  .adaptive-site main .destinations-country-nav {
+    grid-column: 1 / -1;
+    order: 3;
+    justify-content: flex-start;
+    overflow-x: auto;
+    width: 100%;
+    margin-top: 12px;
+    padding-top: 12px;
+  }
+  .adaptive-site main .destinations-country-nav>a { flex-shrink: 0; }
+}
+
+/* Compact/expanded portrait screens: preserve photo grids, give prose one
+   readable column. This also covers desktop split windows and browser zoom. */
+@media (max-width: 1100px) {
+  .adaptive-site main[class] :is(.au-hero-title, .bl-title, .cebu-title,
+    .cl-hero-copy, .hr-title, .dk-title, .fi-hero-copy, .hm-hero-copy,
+    .ice-title, .italy-hero-copy, .mn-hero-copy, .no-hero-copy,
+    .peru-title, .se-title, .tk-title) {
+    left: clamp(20px, 5vw, 56px);
+    right: clamp(20px, 5vw, 56px);
+    width: auto;
+    max-width: 100%;
+  }
+  .adaptive-site main[class] :is(h1, h2, h3, h4),
+  .adaptive-site main[class] :is(h1, h2, h3, h4) :is(span, i, em, b) {
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+  .adaptive-site main[class]>header[class$="-nav"] {
+    grid-template-columns: minmax(0, 1fr) auto;
+    height: auto;
+    min-height: 76px;
+    gap: 12px 20px;
+    padding-block: 16px;
+  }
+  .adaptive-site main[class]>header[class$="-nav"]>p { display: none; }
+  .adaptive-site main[class]>header[class$="-nav"]>nav {
+    grid-column: 1 / -1;
+    order: 3;
+    display: none;
+    max-width: 100%;
+  }
+  .adaptive-site main[class] .destinations-nav>.destinations-country-nav {
+    display: flex;
+    gap: 8px;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+  }
+  .adaptive-site main :is(
+    .alpine-day-intro, .alpine-day-journal-head, .alpine-journal-chapter,
+    .alpine-day-route-feature>header, .alpine-opening, .alpine-latest-card,
+    .alpine-latest-empty, .alpine-format-grid, .alpine-day-route-strip,
+    .night-opening, .journal-copy, .waiting-copy, .first-reaction,
+    .canada-panorama>header, .journal-heading, .postcard-story, .namibia-note,
+    .overview-intro, .overview-story, .overview-story:nth-child(even),
+    .expedition-map, .bolivia-intro, .bolivia-intro-copy,
+    .turkiye-intro, .field-notes, .peru-title>div, .peru-opening, .peru-notes,
+    .mn-intro, .mn-route-head, .mn-chapter, .mn-durmitor, .mn-road-note,
+    .mn-ferry-note, .mn-roadworks, .mn-cetinje header, .mn-lovcen,
+    .au-dispatch, .au-route>header, .au-attraction-group,
+    .si-opening, .si-route, .si-notes, .hr-manifest, .hr-ports header,
+    .hr-harbor, .hr-lakes, .hr-tide-note,
+    .fi-opening, .fi-timeline header, .fi-notes,
+    .no-opening, .se-departure, .se-photo-story, .se-notes,
+    .dk-intro, .dk-route header, .dk-notes, .bl-opening, .bl-opening>div,
+    .bl-rhythm header, .bl-coast, .bl-notes, .cebu-route,
+    .cm-opening, .cm-flavours, .cm-daybook>header,
+    .cl-atacama, .cl-valpo, .tk-prologue, .tk-prologue-copy,
+    .tk-asakusa, .tk-timeline, .ice-manifesto, .ice-manifesto-copy,
+    .ice-index, .ice-route, .golden-heading, .weather-heading,
+    .geothermal-chapter, .gullfoss-hdr-head, .hm-passage>header, .hm-macau,
+    .italy-opening-copy, .italy-chapter header, .italy-tuscany, .italy-venice,
+    .italy-hdr-intro, .italy-hunger-note, .italy-prologue-head,
+    .italy-rome-ruins>header, .italy-vatican-story>header,
+    .italy-between-cities>header, .ks-tide, .ks-fieldnotes,
+    .guide-opening, .visa-lead, .visa-docs, .visa-process article,
+    .field-intro, .field-section header, .pick-layout,
+    .flight-opening, .south-africa-story, .safety-story, .booking-checklist,
+    .route-study>header, .price-snapshot>header, .comparison-note,
+    .transfer-risk>header, .time-tradeoff, .itinerary-opening,
+    .road-reality header, .route-direction header, .minimum-days header,
+    .south-choice header, .balloon-choice header, .road-copy, .direction-copy,
+    .country-facts>header, .country-essentials>header, .overview-coast-feature-head,
+    .chilli-intro, .transport-opening, .park-stay header, .guide-value header,
+    .operator-study header, .vehicle-choice header, .payment-note, .lodge-wild,
+    .medicine-row, .child-note
+  ) {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+  }
+  .adaptive-site main :is(.alpine-day-journal-head, .alpine-day-intro)>* {
+    grid-column: auto;
+    max-width: 100%;
+  }
+  .adaptive-site main .alpine-plan-copy { grid-column: auto; }
+  .adaptive-site main :is(.overview-story:nth-child(even) .overview-placeholder, .overview-story:nth-child(even) .overview-copy) {
+    grid-column: auto;
+    grid-row: auto;
+  }
+  .adaptive-site main .postcard-story aside { position: static; }
+  .adaptive-site main .alpine-day-title { width: 100%; }
+  .adaptive-site main .alpine-day-title h1 {
+    font-size: clamp(2rem, 5.2vw, 3.6rem);
+    line-height: 1.25;
+  }
+  .adaptive-site main :is(.alpine-day-intro h2, .alpine-day-journal-head h2) {
+    font-size: clamp(1.6rem, 3.8vw, 2.5rem);
+    line-height: 1.5;
+  }
+  .adaptive-site main .alpine-journal-chapter h3 {
+    max-width: 100%;
+    font-size: clamp(1.4rem, 3vw, 2rem);
+    line-height: 1.5;
+  }
+  .adaptive-site main .alpine-journal-chapter>div { max-width: 42em; }
+  .adaptive-site main .alpine-journal-chapter p { font-size: 17px; line-height: 1.95; }
+  .adaptive-site main .alpine-day-journal-head { margin-bottom: 48px; }
+  .adaptive-site main .alpine-day-down { display: none; }
+  .adaptive-site main :is(.alpine-day-route-strip ol, .hero-meta) { flex-wrap: wrap; }
+  .adaptive-site main .alpine-day-route-strip ol { width: 100%; justify-content: flex-start; }
+  .adaptive-site main :is(.alpine-day-route-feature figcaption, .alpine-day-film>header, .alpine-day-film>p) { flex-wrap: wrap; gap: 12px; }
+  .adaptive-site main .alpine-day-status { top: 108px; }
+  .adaptive-site main .alpine-day-concept-label { display: none; }
+  .adaptive-site main .alpine-day-hero { padding-top: 170px; }
+  .adaptive-site main .alpine-route-experience { overflow: visible; }
+  .adaptive-site main .alpine-motion-cards { display: none; }
+  .adaptive-site main .alpine-route-mobile-card {
+    display: block;
+    min-height: 0;
+    padding: 24px;
+    border-top: 1px solid #343b37;
+    border-left: 3px solid #ff7545;
+    background: #111513;
+  }
+  .adaptive-site main .alpine-route-mobile-card p { margin: 0; color: #ff7545; font: 10px/1.5 monospace; }
+  .adaptive-site main .alpine-route-mobile-card strong { display: block; margin-top: 10px; font: 400 1.8rem/1.2 Georgia, serif; }
+  .adaptive-site main .alpine-route-mobile-card h3 { margin: 10px 0; font-size: 16px; }
+  .adaptive-site main .alpine-route-mobile-card span { display: block; font-size: 14px; line-height: 1.85; }
+  .adaptive-site main .alpine-route-controls {
+    position: static;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    padding: 12px;
+    background: #0c100f;
+  }
+  .adaptive-site main .alpine-route-controls p { grid-column: 1 / -1; grid-row: 1; justify-content: center; flex-wrap: wrap; }
+  .adaptive-site main .alpine-route-controls button { width: 100%; min-height: 46px; padding: 10px; }
+  .adaptive-site main :is(.canada-stats, .night-timeline, .overview-facts) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .adaptive-site main :is(.night-opening, .journal-copy, .waiting-copy, .first-reaction) {
+    width: auto;
+    margin-inline: clamp(22px, 5vw, 54px);
+  }
+  .adaptive-site main :is(.canada-hero-copy h1, .destinations-intro h1) {
+    font-size: clamp(2.8rem, 8vw, 5.5rem);
+    line-height: 1.15;
+  }
+  .adaptive-site main .destinations-intro { min-height: 0; padding-block: 80px; }
+  .adaptive-site main .destinations-intro::before { top: 30px; }
+  .adaptive-site main .destinations-intro::after { bottom: 30px; }
+  .adaptive-site main .destination-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .adaptive-site main .destination-card { min-width: 0; }
+  .adaptive-site main .destination-card h2 { font-size: clamp(1.8rem, 4vw, 3rem); }
+  .adaptive-site main .harbour-passage { grid-template-columns: minmax(0, 1fr); }
+  .adaptive-site main :is(.fi-photo-study, .ks-granite-feature) { grid-template-columns: minmax(0, 1fr); }
+  .adaptive-site main .fi-photo-study>* { grid-column: auto; grid-row: auto; }
+  .adaptive-site main :is(.fi-photo-study blockquote span, .fi-faith header h2, .fi-market header h2, .fi-sound h2) { white-space: normal; }
+}
+
+/* Outer display and narrow split view. Never shrink the desktop canvas. */
+@media (max-width: 600px) {
+  .adaptive-site main[class] h1 { font-size: clamp(1.9rem, 8vw, 3rem); line-height: 1.25; }
+  .adaptive-site main[class] h2 { font-size: clamp(1.65rem, 6.5vw, 2.4rem); line-height: 1.35; }
+  .adaptive-site main[class] h3 { font-size: clamp(1.3rem, 5.5vw, 1.9rem); line-height: 1.4; }
+  .adaptive-site main :is(.destination-grid, .masonry) { grid-template-columns: minmax(0, 1fr); columns: 1; }
+  .adaptive-site main .destination-card h2 { font-size: clamp(2.2rem, 10vw, 3.7rem); }
+  .adaptive-site main :is(.alpine-day-hero, .alpine-day-intro, .alpine-day-journal, .alpine-day-route-feature) {
+    padding-inline: 20px;
+  }
+  .adaptive-site main .alpine-day-title h1 { font-size: clamp(1.9rem, 7.8vw, 2.8rem); }
+  .adaptive-site main .alpine-journal-chapter p { font-size: 16px; }
+  .adaptive-site main .alpine-day-route-feature img { width: 100%; height: auto; }
+  .adaptive-site main .alpine-day-status { gap: 10px; }
+}
+
+/* A rotated phone has a wide viewport but little vertical room. Keep hero
+   copy in document flow and reserve space below each navigation bar. */
+@media (orientation: landscape) and (max-height: 600px) and (max-width: 1400px) {
+  .adaptive-site .site-hero { min-height: 100svh; padding-top: 120px; padding-bottom: 36px; }
+  .adaptive-site main :is(
+    .namibia-hero, .canada-hero, .au-hero, .bl-hero, .cebu-hero,
+    .cl-hero, .hr-hero, .dk-hero, .fi-hero, .hm-hero, .ice-hero,
+    .italy-hero, .ks-hero, .mn-hero, .no-hero, .peru-hero, .si-hero,
+    .se-hero, .tk-hero, .turkiye-hero, .bolivia-hero, .alpine-hero,
+    .alpine-day-hero
+  ) {
+    height: auto;
+    min-height: 100svh;
+    padding-top: 155px;
+    padding-bottom: 36px;
+  }
+  .adaptive-site main[class] :is(.hero-copy, .canada-hero-copy, .au-hero-title,
+    .bl-title, .cebu-title, .cl-hero-copy, .hr-title,
+    .dk-title, .bolivia-title, .fi-hero-copy, .hm-hero-copy,
+    .ice-title, .se-title, .tk-title,
+    .italy-hero-copy, .ks-hero-copy, .mn-hero-copy, .no-hero-copy,
+    .peru-title, .si-hero-copy, .se-hero-copy, .tk-hero-copy,
+    .turkiye-hero-copy, .bolivia-hero-copy, .alpine-hero-copy,
+    .alpine-day-title) {
+    position: relative;
+    inset: auto;
+    margin-inline: clamp(20px, 5vw, 68px);
+    width: auto;
+    max-width: 100%;
+  }
+  .adaptive-site main :is(.alpine-hero-copy, .alpine-day-title, .canada-hero-copy, .hero-copy) { margin-inline: 0; }
+  .adaptive-site main :is(.au-hero>img, .hm-hero>img, .peru-hero>img, .dk-hero>img) { position: absolute; inset: 0; height: 100%; min-height: 0; }
+  .adaptive-site main .dk-hero { grid-template-columns: minmax(0, 1fr); }
+  .adaptive-site main .dk-hero aside { grid-column: 1; writing-mode: horizontal-tb; padding: 20px; }
+  .adaptive-site main :is(.au-hero-title, .hm-hero-copy) { z-index: 2; }
+  .adaptive-site main :is(.au-hero-caption, .hm-hero aside) {
+    position: relative;
+    inset: auto;
+    width: auto;
+    max-width: 42em;
+    margin: 20px clamp(20px, 5vw, 68px) 0;
+    z-index: 2;
+    flex-wrap: wrap;
+  }
+  .adaptive-site main :is(.canada-scroll, .alpine-scroll, .alpine-day-down) { display: none; }
+  .adaptive-site main :is(.hero-copy h1, .canada-hero-copy h1,
+    .au-hero-title h1, .hm-hero-copy h1, .alpine-hero-copy h1, .alpine-day-title h1) {
+    font-size: clamp(2rem, 5vw, 3.75rem);
+    line-height: 1.1;
+    margin-block: 16px;
+  }
+}
+
+@media (any-pointer: coarse) {
+  .adaptive-site main :is(.destinations-nav, .alpine-day-nav, .travel-nav) a {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+  }
+  .adaptive-site main .destinations-country-nav>a { min-width: 44px; }
+}
