@@ -144,6 +144,13 @@ window.HDR_SITE_DATA = {
   ],
   "photoDetails": [
     {
+      "title": "日照金山 Matterhorn",
+      "category": "photo",
+      "src": "Photo/matterhorn-alpenglow.avif",
+      "fullSrc": "Photo/matterhorn-alpenglow.avif",
+      "meta": "HDR AVIF"
+    },
+    {
       "title": "Pandion haliaetus",
       "category": "photo",
       "src": "Photo/AF7I3688-1782653423632.avif",
