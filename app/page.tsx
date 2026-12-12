@@ -2,6 +2,7 @@ import { copy } from "@/lib/copy";
 import { getFeaturedHeroImage, getFilmItems, getMusicItems, getPhotographyItems, getPhotoComparisons, photoSrc } from "@/lib/site-data";
 import { FilmGrid, Hero, PhotoMasonry, SectionHeader, SiteFrame, TextPanel } from "@/components/site-components";
 import { BeforeAfterSlider } from "@/components/before-after-slider";
+import { HdrStatusBadge } from "@/components/hdr-diagnostics";
 import { JsonLd } from "@/components/json-ld";
 import { absUrl } from "@/lib/url";
 
@@ -50,6 +51,7 @@ export default function HomePage() {
       {comparisons.length > 0 ? (
         <section className="px-5 pb-8 pt-8 lg:px-8">
           <div className="mx-auto w-full max-w-5xl space-y-10 lg:w-2/3 lg:max-w-none">
+            <HdrStatusBadge />
             {comparisons.map((photo) => (
               <div key={photo.src}>
                 <BeforeAfterSlider
