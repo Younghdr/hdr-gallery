@@ -144,3 +144,38 @@ export function HdrDiagnostics() {
     </div>
   );
 }
+
+export function HdrStatusBadge() {
+  const diagnostics = useHdrDiagnostics();
+
+  if (!diagnostics) return null;
+
+  const content =
+    diagnostics.status === "hdr"
+      ? {
+          dot: "bg-emerald-300",
+          zh: "你的裝置正在以 HDR 觀看，下面的對比是完整的 HDR 效果",
+          en: "You are viewing in HDR. The comparisons below show the full effect.",
+        }
+      : diagnostics.status === "css-only"
+        ? {
+            dot: "bg-amber-300",
+            zh: "瀏覽器支援 HDR 色彩，但未偵測到 HDR 輸出，請確認螢幕已開啟 HDR",
+            en: "Your browser supports HDR color, but HDR output was not detected. Check that HDR is enabled on your display.",
+          }
+        : {
+            dot: "bg-mist",
+            zh: "你目前以 SDR 觀看，換 HDR 螢幕搭配 Safari 或 Chrome 能看到完整效果",
+            en: "You are viewing in SDR. Use an HDR display with Safari or Chrome for the full effect.",
+          };
+
+  return (
+    <div className="mx-auto mb-10 flex w-fit max-w-full items-start gap-3 rounded-full border border-gold/30 bg-gold/10 px-5 py-3 text-left">
+      <span className={`mt-1.5 h-2.5 w-2.5 shrink-0 rounded-full ${content.dot}`} aria-hidden="true" />
+      <span>
+        <span className="block text-sm font-semibold text-pearl">{content.zh}</span>
+        <span className="mt-0.5 block text-xs text-mist">{content.en}</span>
+      </span>
+    </div>
+  );
+}
