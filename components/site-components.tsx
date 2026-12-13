@@ -345,8 +345,7 @@ export function PhotoMasonry({
         className="h-auto w-full object-contain transition duration-700 group-hover:scale-[1.025]"
       />
       <div className={mode === "link" ? "px-5 py-4" : "p-5"}>
-        <p className="text-xs font-semibold uppercase tracking-[0.18em] text-gold">HDR Photography</p>
-        <h3 className="mt-2 text-lg font-semibold text-pearl">{photo.title || "HDR Frame"}</h3>
+        <h3 className="text-lg font-semibold text-pearl">{photo.title || "HDR Frame"}</h3>
         {mode !== "link" && photo.description ? <p className="mt-2 text-sm leading-6 text-mist">{photo.description}</p> : null}
       </div>
     </>
