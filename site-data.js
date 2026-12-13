@@ -58,7 +58,6 @@ window.HDR_SITE_DATA = {
       "category": "photo",
       "src": "Photo/A0163665-1782235691664.avif",
       "fullSrc": "Photo/A0163665-1782235691664.avif",
-      "description": "HDR photo work.",
       "meta": "AVIF / Ultra HDR JPEG"
     },
     {
@@ -66,7 +65,6 @@ window.HDR_SITE_DATA = {
       "category": "photo",
       "src": "Photo/20243002-已增強-雜訊減少-1782227596537.avif",
       "fullSrc": "Photo/20243002-已增強-雜訊減少-1782227596537.avif",
-      "description": "HDR photo work.",
       "meta": "AVIF / Ultra HDR JPEG"
     },
     {
@@ -74,7 +72,6 @@ window.HDR_SITE_DATA = {
       "category": "photo",
       "src": "Photo/2Y6A0420-1782056905234.avif",
       "fullSrc": "Photo/2Y6A0420-1782056905234.avif",
-      "description": "HDR photo work.",
       "meta": "AVIF / Ultra HDR JPEG"
     },
     {
@@ -82,7 +79,6 @@ window.HDR_SITE_DATA = {
       "category": "photo",
       "src": "Photo/2Y6A8536-1782056244124.avif",
       "fullSrc": "Photo/2Y6A8536-1782056244124.avif",
-      "description": "HDR photo work.",
       "meta": "AVIF / Ultra HDR JPEG"
     },
     {
@@ -90,7 +86,6 @@ window.HDR_SITE_DATA = {
       "category": "photo",
       "src": "Photo/2Y6A0399-1782053173446.avif",
       "fullSrc": "Photo/2Y6A0399-1782053173446.avif",
-      "description": "HDR photo work.",
       "meta": "AVIF / Ultra HDR JPEG"
     },
     {
@@ -98,7 +93,6 @@ window.HDR_SITE_DATA = {
       "category": "photo",
       "src": "Photo/2Y6A0543-1782052717397.avif",
       "fullSrc": "Photo/2Y6A0543-1782052717397.avif",
-      "description": "HDR photo work.",
       "meta": "AVIF / Ultra HDR JPEG"
     },
     {
@@ -106,7 +100,6 @@ window.HDR_SITE_DATA = {
       "category": "photo",
       "src": "Photo/2Y6A7079-1781977032501.avif",
       "fullSrc": "Photo/2Y6A7079-1781977032501.avif",
-      "description": "HDR photo work.",
       "meta": "AVIF / 原始 HDR"
     },
     {
@@ -114,7 +107,6 @@ window.HDR_SITE_DATA = {
       "category": "photo",
       "src": "Photo/AF7I6722-1782196199512.avif",
       "fullSrc": "Photo/AF7I6722-1782196199512.avif",
-      "description": "HDR photo work.",
       "meta": "AVIF / Ultra HDR JPEG"
     }
   ],
@@ -155,7 +147,6 @@ window.HDR_SITE_DATA = {
       "category": "photo",
       "src": "Photo/AF7I3688-1782653423632.avif",
       "fullSrc": "Photo/AF7I3688-1782653423632.avif",
-      "description": "HDR photo work.",
       "meta": "AVIF / Ultra HDR JPEG / HEIC original"
     },
     {
@@ -163,7 +154,6 @@ window.HDR_SITE_DATA = {
       "category": "photo",
       "src": "Photo/DJI_0065-1782499816506.avif",
       "fullSrc": "Photo/DJI_0065-1782499816506.avif",
-      "description": "HDR photo work.",
       "meta": "AVIF / Ultra HDR JPEG / HEIC original"
     },
     {
@@ -171,7 +161,6 @@ window.HDR_SITE_DATA = {
       "category": "photo",
       "src": "Photo/P1110416-1782498388799.avif",
       "fullSrc": "Photo/P1110416-1782498388799.avif",
-      "description": "HDR photo work.",
       "meta": "AVIF / Ultra HDR JPEG / HEIC original"
     },
     {
@@ -179,7 +168,6 @@ window.HDR_SITE_DATA = {
       "category": "photo",
       "src": "Photo/IMG_1530-1782489580885.avif",
       "fullSrc": "Photo/IMG_1530-1782489580885.avif",
-      "description": "HDR photo work.",
       "meta": "AVIF / Ultra HDR JPEG / HEIC original"
     },
     {
@@ -187,7 +175,6 @@ window.HDR_SITE_DATA = {
       "category": "photo",
       "src": "Photo/P1060693-1782487562431.avif",
       "fullSrc": "Photo/P1060693-1782487562431.avif",
-      "description": "HDR photo work.",
       "meta": "AVIF / Ultra HDR JPEG / HEIC original"
     },
     {
@@ -195,7 +182,6 @@ window.HDR_SITE_DATA = {
       "category": "photo",
       "src": "Photo/IMG_7171-1782487562407.avif",
       "fullSrc": "Photo/IMG_7171-1782487562407.avif",
-      "description": "HDR photo work.",
       "meta": "AVIF / Ultra HDR JPEG / HEIC original"
     },
     {
@@ -203,7 +189,6 @@ window.HDR_SITE_DATA = {
       "category": "photo",
       "src": "Photo/IMG_7334.avif",
       "fullSrc": "Photo/IMG_7334.avif",
-      "description": "HDR photo work.",
       "meta": "AVIF / Ultra HDR JPEG / HEIC original"
     },
     {
@@ -211,7 +196,6 @@ window.HDR_SITE_DATA = {
       "category": "photo",
       "src": "Photo/P1050385-編輯-1782316996279.avif",
       "fullSrc": "Photo/P1050385-編輯-1782316996279.avif",
-      "description": "HDR photo work.",
       "meta": "AVIF / Ultra HDR JPEG"
     },
     {
@@ -219,7 +203,6 @@ window.HDR_SITE_DATA = {
       "category": "photo",
       "src": "Photo/IMG_6880.avif",
       "fullSrc": "Photo/IMG_6880.avif",
-      "description": "HDR photo work.",
       "meta": "AVIF / Ultra HDR JPEG / HEIC original"
     },
     {
@@ -227,7 +210,6 @@ window.HDR_SITE_DATA = {
       "category": "photo",
       "src": "Photo/IMG_4318.avif",
       "fullSrc": "Photo/IMG_4318.avif",
-      "description": "HDR photo work.",
       "meta": "AVIF / Ultra HDR JPEG / HEIC original"
     },
     {
@@ -235,7 +217,6 @@ window.HDR_SITE_DATA = {
       "category": "photo",
       "src": "Photo/IMG_3960-1782320454592.avif",
       "fullSrc": "Photo/IMG_3960-1782320454592.avif",
-      "description": "HDR photo work.",
       "meta": "AVIF / Ultra HDR JPEG"
     },
     {
@@ -243,7 +224,6 @@ window.HDR_SITE_DATA = {
       "category": "photo",
       "src": "Photo/IMG_1248-1782494610661.avif",
       "fullSrc": "Photo/IMG_1248-1782494610661.avif",
-      "description": "HDR photo work.",
       "meta": "AVIF / Ultra HDR JPEG / HEIC original"
     },
     {
@@ -251,7 +231,6 @@ window.HDR_SITE_DATA = {
       "category": "photo",
       "src": "Photo/P1020926-1782316996239.avif",
       "fullSrc": "Photo/P1020926-1782316996239.avif",
-      "description": "HDR photo work.",
       "meta": "AVIF / Ultra HDR JPEG"
     },
     {
@@ -259,7 +238,6 @@ window.HDR_SITE_DATA = {
       "category": "photo",
       "src": "Photo/P1020820-1782316996219.avif",
       "fullSrc": "Photo/P1020820-1782316996219.avif",
-      "description": "HDR photo work.",
       "meta": "AVIF / Ultra HDR JPEG"
     },
     {
@@ -267,7 +245,6 @@ window.HDR_SITE_DATA = {
       "category": "photo",
       "src": "Photo/IMG_7570-1782316996200.avif",
       "fullSrc": "Photo/IMG_7570-1782316996200.avif",
-      "description": "HDR photo work.",
       "meta": "AVIF / Ultra HDR JPEG"
     },
     {
@@ -275,7 +252,6 @@ window.HDR_SITE_DATA = {
       "category": "photo",
       "src": "Photo/IMG_1921-1782316996095.avif",
       "fullSrc": "Photo/IMG_1921-1782316996095.avif",
-      "description": "HDR photo work.",
       "meta": "AVIF / Ultra HDR JPEG"
     },
     {
@@ -283,7 +259,6 @@ window.HDR_SITE_DATA = {
       "category": "photo",
       "src": "Photo/SDIM1207-1782310873060.avif",
       "fullSrc": "Photo/SDIM1207-1782310873060.avif",
-      "description": "HDR photo work.",
       "meta": "AVIF / Ultra HDR JPEG"
     },
     {
@@ -291,7 +266,6 @@ window.HDR_SITE_DATA = {
       "category": "photo",
       "src": "Photo/IMG_8603-1782310873047.avif",
       "fullSrc": "Photo/IMG_8603-1782310873047.avif",
-      "description": "HDR photo work.",
       "meta": "AVIF / Ultra HDR JPEG"
     },
     {
@@ -299,7 +273,6 @@ window.HDR_SITE_DATA = {
       "category": "photo",
       "src": "Photo/IMG_6806-1782310873012.avif",
       "fullSrc": "Photo/IMG_6806-1782310873012.avif",
-      "description": "HDR photo work.",
       "meta": "AVIF / Ultra HDR JPEG"
     },
     {
@@ -307,7 +280,6 @@ window.HDR_SITE_DATA = {
       "category": "photo",
       "src": "Photo/IMG_2105-1782310872956.avif",
       "fullSrc": "Photo/IMG_2105-1782310872956.avif",
-      "description": "HDR photo work.",
       "meta": "AVIF / Ultra HDR JPEG"
     },
     {
@@ -315,7 +287,6 @@ window.HDR_SITE_DATA = {
       "category": "photo",
       "src": "Photo/IMG_2041-1782310872938.avif",
       "fullSrc": "Photo/IMG_2041-1782310872938.avif",
-      "description": "HDR photo work.",
       "meta": "AVIF / Ultra HDR JPEG"
     },
     {
@@ -323,7 +294,6 @@ window.HDR_SITE_DATA = {
       "category": "photo",
       "src": "Photo/IMG_1272-1782494610679.avif",
       "fullSrc": "Photo/IMG_1272-1782494610679.avif",
-      "description": "HDR photo work.",
       "meta": "AVIF / Ultra HDR JPEG / HEIC original"
     },
     {
@@ -331,7 +301,6 @@ window.HDR_SITE_DATA = {
       "category": "photo",
       "src": "Photo/IMG_0630-1782310872864.avif",
       "fullSrc": "Photo/IMG_0630-1782310872864.avif",
-      "description": "HDR photo work.",
       "meta": "AVIF / Ultra HDR JPEG"
     },
     {
@@ -339,7 +308,6 @@ window.HDR_SITE_DATA = {
       "category": "photo",
       "src": "Photo/DJI_0008-1782237709695.avif",
       "fullSrc": "Photo/DJI_0008-1782237709695.avif",
-      "description": "HDR photo work.",
       "meta": "AVIF / Ultra HDR JPEG"
     },
     {
@@ -347,7 +315,6 @@ window.HDR_SITE_DATA = {
       "category": "photo",
       "src": "Photo/DJI_0004-1782237667319.avif",
       "fullSrc": "Photo/DJI_0004-1782237667319.avif",
-      "description": "HDR photo work.",
       "meta": "AVIF / Ultra HDR JPEG"
     },
     {
@@ -355,7 +322,6 @@ window.HDR_SITE_DATA = {
       "category": "photo",
       "src": "Photo/A0163665-1782235691664.avif",
       "fullSrc": "Photo/A0163665-1782235691664.avif",
-      "description": "HDR photo work.",
       "meta": "AVIF / Ultra HDR JPEG"
     },
     {
@@ -363,7 +329,6 @@ window.HDR_SITE_DATA = {
       "category": "photo",
       "src": "Photo/20243002-已增強-雜訊減少-1782227596537.avif",
       "fullSrc": "Photo/20243002-已增強-雜訊減少-1782227596537.avif",
-      "description": "HDR photo work.",
       "meta": "AVIF / Ultra HDR JPEG"
     },
     {
@@ -371,7 +336,6 @@ window.HDR_SITE_DATA = {
       "category": "photo",
       "src": "Photo/2Y6A0420-1782056905234.avif",
       "fullSrc": "Photo/2Y6A0420-1782056905234.avif",
-      "description": "HDR photo work.",
       "meta": "AVIF / Ultra HDR JPEG"
     },
     {
@@ -379,7 +343,6 @@ window.HDR_SITE_DATA = {
       "category": "photo",
       "src": "Photo/2Y6A8536-1782056244124.avif",
       "fullSrc": "Photo/2Y6A8536-1782056244124.avif",
-      "description": "HDR photo work.",
       "meta": "AVIF / Ultra HDR JPEG"
     },
     {
@@ -387,7 +350,6 @@ window.HDR_SITE_DATA = {
       "category": "photo",
       "src": "Photo/IMG_7473.avif",
       "fullSrc": "Photo/IMG_7473.avif",
-      "description": "HDR photo work.",
       "meta": "AVIF / Ultra HDR JPEG / HEIC original"
     },
     {
@@ -395,7 +357,6 @@ window.HDR_SITE_DATA = {
       "category": "photo",
       "src": "Photo/2Y6A0399-1782053173446.avif",
       "fullSrc": "Photo/2Y6A0399-1782053173446.avif",
-      "description": "HDR photo work.",
       "meta": "AVIF / Ultra HDR JPEG"
     },
     {
@@ -403,7 +364,6 @@ window.HDR_SITE_DATA = {
       "category": "photo",
       "src": "Photo/2Y6A0543-1782052717397.avif",
       "fullSrc": "Photo/2Y6A0543-1782052717397.avif",
-      "description": "HDR photo work.",
       "meta": "AVIF / Ultra HDR JPEG"
     },
     {
@@ -411,7 +371,6 @@ window.HDR_SITE_DATA = {
       "category": "photo",
       "src": "Photo/2Y6A7079-1781977032501.avif",
       "fullSrc": "Photo/2Y6A7079-1781977032501.avif",
-      "description": "HDR photo work.",
       "meta": "AVIF / 原始 HDR"
     },
     {
@@ -419,7 +378,6 @@ window.HDR_SITE_DATA = {
       "category": "photo",
       "src": "Photo/AF7I6722-1782196199512.avif",
       "fullSrc": "Photo/AF7I6722-1782196199512.avif",
-      "description": "HDR photo work.",
       "meta": "AVIF / Ultra HDR JPEG"
     }
   ],
