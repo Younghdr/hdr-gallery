@@ -87,7 +87,7 @@ function Header() {
   const normalizedPathname = pathname.replace(basePath, "") || "/";
 
   const navLinkClass = (active: boolean) =>
-    `rounded-full px-4 py-2 text-sm transition ${
+    `whitespace-nowrap rounded-full px-2 py-2 text-sm transition xl:px-4 ${
       active ? "bg-white/12 text-pearl" : "text-mist hover:bg-white/8 hover:text-pearl"
     }`;
 
@@ -201,7 +201,7 @@ function Footer() {
           <p className="mt-2 max-w-2xl text-sm italic leading-7 text-mist/80">{copy.footer.en}</p>
           <p className="mt-5 text-xs tracking-[0.2em] text-gold">{copy.footer.themesZh} <span className="mx-2 text-mist/40">/</span> {copy.footer.themesEn}</p>
         </div>
-        <div className="flex flex-wrap gap-3 md:justify-end">
+        <div className="flex flex-wrap content-start gap-3 md:max-w-md md:justify-end">
           {navItems.map((item) => (
             <Link key={item.href} href={item.href} className="text-sm text-mist transition hover:text-pearl">
               {item.label}

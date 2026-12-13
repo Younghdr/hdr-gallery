@@ -10,6 +10,7 @@ export const navItems = [
   { href: "/travel", label: "Travel", labelZh: "旅遊" },
   { href: "/photography", label: "HDR Photography", labelZh: "HDR 攝影" },
   { href: "/films", label: "HDR Films", labelZh: "HDR 影片" },
+  { href: process.env.NEXT_PUBLIC_WATCH_URL || "https://younghdr.github.io/watch-gallery/", label: "3D Studio", labelZh: "立體展示" },
   { href: "/tests", label: "Display Tests", labelZh: "顯示測試" },
   { href: "/about", label: "About", labelZh: "關於" },
   { href: "/contact", label: "Contact", labelZh: "聯繫" },
